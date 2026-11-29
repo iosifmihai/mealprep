@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:57:38.181Z",
+ "updated": "2026-11-29T13:21:26.746Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -284,7 +284,7 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 533,
+   "offersFound": 537,
    "matched": 28,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
@@ -296,12 +296,15 @@
    ]
   },
   "kaufland": {
-   "offersFound": 346,
+   "offersFound": 345,
    "matched": 18,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO48-OC2",
     "RO_ro_Magazine3_3400_RO48-OC3",
-    "RO_ro_Wrapper2_3400_RO48-CL4"
+    "RO_ro_Wrapper2_3400_RO48-CL4",
+    "RO_ro_Magazine3_3400_RO49-OC3",
+    "RO_ro_Wrapper2_3400_RO49-CL4",
+    "RO_ro_Magazine2_3400_RO49-CL6"
    ]
   }
  }
