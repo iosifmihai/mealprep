@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:21:26.746Z",
+ "updated": "2026-11-30T15:23:55.095Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -9,15 +9,9 @@
     "promo": true
    },
    "pulpe_pui": {
-    "price": 7.92,
-    "offerTitle": "Pulpe de pui întregi per 100 g",
-    "offerPrice": 0.99,
-    "promo": true
-   },
-   "somon": {
-    "price": 28.32,
-    "offerTitle": "Somon sălbatic în foietaj 300 g",
-    "offerPrice": 16.99,
+    "price": 11.32,
+    "offerTitle": "- Pulpe inferioare de pui 600 g",
+    "offerPrice": 8.49,
     "promo": true
    },
    "oua": {
@@ -32,22 +26,10 @@
     "offerPrice": 2.99,
     "promo": true
    },
-   "mozzarella": {
-    "price": 3.49,
-    "offerTitle": "MILBONA Mozzarella Classic 125 g",
-    "offerPrice": 3.49,
-    "promo": true
-   },
    "lapte": {
     "price": 4.99,
     "offerTitle": "Pilos Lapte Barista UHT 1 L",
     "offerPrice": 4.99,
-    "promo": true
-   },
-   "parmezan": {
-    "price": 11.19,
-    "offerTitle": "MILBONA Parmezan ras / fâșii 125 g",
-    "offerPrice": 13.99,
     "promo": true
    },
    "orez": {
@@ -56,34 +38,10 @@
     "offerPrice": 5.79,
     "promo": true
    },
-   "paine": {
-    "price": 7.72,
-    "offerTitle": "Deluxe Pâine cu maia de grâu, secară și făină cu grâu 550 g",
-    "offerPrice": 8.49,
-    "promo": true
-   },
    "cartofi": {
     "price": 3.58,
     "offerTitle": "Cartofi albi per kg",
     "offerPrice": 1.79,
-    "promo": true
-   },
-   "broccoli": {
-    "price": 6.99,
-    "offerTitle": "Broccoli 500 g",
-    "offerPrice": 6.99,
-    "promo": true
-   },
-   "rosii": {
-    "price": 15.98,
-    "offerTitle": "Roșii cherry caserolă 500 g",
-    "offerPrice": 7.99,
-    "promo": true
-   },
-   "banane": {
-    "price": 5.09,
-    "offerTitle": "Banane per kg",
-    "offerPrice": 4.99,
     "promo": true
    },
    "avocado": {
@@ -93,8 +51,8 @@
     "promo": true
    },
    "lamaie": {
-    "price": 2.5,
-    "offerTitle": "Lămâi per kg",
+    "price": 4.99,
+    "offerTitle": "Lămâi cu coajă netratată plasă 500 g",
     "offerPrice": 4.99,
     "promo": true
    },
@@ -141,9 +99,9 @@
     "promo": true
    },
    "porc": {
-    "price": 8.95,
-    "offerTitle": "Baroni Pate de porc 200 g",
-    "offerPrice": 1.79,
+    "price": 18.9,
+    "offerTitle": "- Spată de porc fără os per 100 g",
+    "offerPrice": 1.89,
     "promo": true
    },
    "miel": {
@@ -153,9 +111,9 @@
     "promo": true
    },
    "carnati": {
-    "price": 4,
-    "offerTitle": "- Cârnați subțiri de porc 500 g",
-    "offerPrice": 9.99,
+    "price": 5,
+    "offerTitle": "Cârnați țărănești de porc 500 g",
+    "offerPrice": 12.49,
     "promo": true
    },
    "maioneza": {
@@ -284,19 +242,19 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 537,
-   "matched": 28,
+   "offersFound": 471,
+   "matched": 21,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
     "nota-de-informare-serviciul-clien-i",
     "informare-supravegherea-video",
-    "catalogul-saptamanal-de-luni-23-11-pana-duminica-29-11",
-    "catalogul-saptamanal-de-luni-30-11-pana-duminica-06-12"
+    "catalogul-saptamanal-de-luni-30-11-pana-duminica-06-12",
+    "catalogul-deluxe"
    ]
   },
   "kaufland": {
-   "offersFound": 345,
+   "offersFound": 344,
    "matched": 18,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO48-OC2",
