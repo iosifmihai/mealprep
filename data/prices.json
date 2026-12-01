@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:23:55.095Z",
+ "updated": "2026-12-01T22:35:46.764Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -44,6 +44,42 @@
     "offerPrice": 1.79,
     "promo": true
    },
+   "broccoli": {
+    "price": 5.99,
+    "offerTitle": "Broccoli 500 g",
+    "offerPrice": 5.99,
+    "promo": true
+   },
+   "usturoi": {
+    "price": 1.95,
+    "offerTitle": "Usturoi per kg",
+    "offerPrice": 12.99,
+    "promo": true
+   },
+   "rosii": {
+    "price": 3.33,
+    "offerTitle": "Cartofi roșii pungă 3 kg",
+    "offerPrice": 9.99,
+    "promo": true
+   },
+   "castraveti": {
+    "price": 2.49,
+    "offerTitle": "Castraveți Fabio per buc.",
+    "offerPrice": 2.49,
+    "promo": true
+   },
+   "spanac": {
+    "price": 4.4,
+    "offerTitle": "Spanac per pungă 500 g",
+    "offerPrice": 10.99,
+    "promo": true
+   },
+   "salata": {
+    "price": 5.49,
+    "offerTitle": "Salată Romana per buc.",
+    "offerPrice": 5.49,
+    "promo": true
+   },
    "avocado": {
     "price": 3.99,
     "offerTitle": "Avocado Hass per buc.",
@@ -51,8 +87,8 @@
     "promo": true
    },
    "lamaie": {
-    "price": 4.99,
-    "offerTitle": "Lămâi cu coajă netratată plasă 500 g",
+    "price": 2.5,
+    "offerTitle": "Lămâi plasă 1 kg",
     "offerPrice": 4.99,
     "promo": true
    },
@@ -99,9 +135,9 @@
     "promo": true
    },
    "porc": {
-    "price": 18.9,
-    "offerTitle": "- Spată de porc fără os per 100 g",
-    "offerPrice": 1.89,
+    "price": 24.98,
+    "offerTitle": "Cârnați țărănești de porc 500 g",
+    "offerPrice": 12.49,
     "promo": true
    },
    "miel": {
@@ -114,6 +150,12 @@
     "price": 5,
     "offerTitle": "Cârnați țărănești de porc 500 g",
     "offerPrice": 12.49,
+    "promo": true
+   },
+   "ciuperci": {
+    "price": 6.5,
+    "offerTitle": "Ciuperci grill Champignon albe caserolă 1 kg",
+    "offerPrice": 12.99,
     "promo": true
    },
    "maioneza": {
@@ -242,24 +284,21 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 471,
-   "matched": 21,
+   "offersFound": 473,
+   "matched": 28,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
     "nota-de-informare-serviciul-clien-i",
     "informare-supravegherea-video",
     "catalogul-saptamanal-de-luni-30-11-pana-duminica-06-12",
-    "catalogul-deluxe"
+    "catalogul-saptamanal-de-luni-07-12-pana-duminica-13-12"
    ]
   },
   "kaufland": {
    "offersFound": 344,
    "matched": 18,
    "leaflets": [
-    "RO_ro_leaflet6_3400_RO48-OC2",
-    "RO_ro_Magazine3_3400_RO48-OC3",
-    "RO_ro_Wrapper2_3400_RO48-CL4",
     "RO_ro_Magazine3_3400_RO49-OC3",
     "RO_ro_Wrapper2_3400_RO49-CL4",
     "RO_ro_Magazine2_3400_RO49-CL6"
