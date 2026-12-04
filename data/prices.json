@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:47:00.727Z",
+ "updated": "2026-12-04T05:11:34.542Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -12,6 +12,12 @@
     "price": 11.12,
     "offerTitle": "Pulpe de pui, superioare și inferioare per 100 g",
     "offerPrice": 1.39,
+    "promo": true
+   },
+   "somon": {
+    "price": 29.98,
+    "offerTitle": "Ocean Sea Burger de somon 200 g",
+    "offerPrice": 11.99,
     "promo": true
    },
    "oua": {
@@ -130,7 +136,7 @@
    },
    "cascaval": {
     "price": 13.32,
-    "offerTitle": "Cașcaval rotund 300 g",
+    "offerTitle": "Pilos Cașcaval rotund 300 g",
     "offerPrice": 9.99,
     "promo": true
    },
@@ -320,8 +326,8 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 540,
-   "matched": 31,
+   "offersFound": 544,
+   "matched": 32,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
@@ -332,9 +338,10 @@
    ]
   },
   "kaufland": {
-   "offersFound": 355,
+   "offersFound": 352,
    "matched": 21,
    "leaflets": [
+    "RO_ro_leaflet6_3400_RO49-OC2",
     "RO_ro_Magazine3_3400_RO49-OC3",
     "RO_ro_Wrapper2_3400_RO49-CL4",
     "RO_ro_Magazine2_3400_RO49-CL6"
