@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:11:34.542Z",
+ "updated": "2026-12-05T13:18:15.676Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -42,6 +42,12 @@
     "price": 23.16,
     "offerTitle": "RISO SCOTTI Orez ușor de gătit 2 x 125 g",
     "offerPrice": 5.79,
+    "promo": true
+   },
+   "fasole": {
+    "price": 6.38,
+    "offerTitle": "Fasole bătută 250 g",
+    "offerPrice": 3.99,
     "promo": true
    },
    "paine": {
@@ -299,9 +305,9 @@
     "promo": true
    },
    "porc": {
-    "price": 11.99,
-    "offerTitle": "Spată de porc cu os\nkg kg",
-    "offerPrice": 11.99,
+    "price": 14.99,
+    "offerTitle": "Piept de porc bucată, întreg\nkg kg",
+    "offerPrice": 14.99,
     "promo": true
    },
    "carnati": {
@@ -326,8 +332,8 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 544,
-   "matched": 32,
+   "offersFound": 540,
+   "matched": 33,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
@@ -338,7 +344,7 @@
    ]
   },
   "kaufland": {
-   "offersFound": 352,
+   "offersFound": 346,
    "matched": 21,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO49-OC2",
