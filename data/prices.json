@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-06T13:27:03.134Z",
+ "updated": "2026-12-07T15:15:50.800Z",
  "stores": {
   "lidl": {
-   "piept_pui": {
-    "price": 24.5,
-    "offerTitle": "Piept de pui dezosat per 100 g",
-    "offerPrice": 2.45,
-    "promo": true
-   },
    "pulpe_pui": {
     "price": 11.12,
     "offerTitle": "Pulpe de pui, superioare și inferioare per 100 g",
@@ -20,28 +14,16 @@
     "offerPrice": 11.99,
     "promo": true
    },
-   "oua": {
-    "price": 8,
-    "offerTitle": "- Ouă M Sol 30 buc.",
-    "offerPrice": 23.99,
-    "promo": true
-   },
    "iaurt_grec": {
-    "price": 7.97,
-    "offerTitle": "Iaurt bio cu specific grecesc 150 g",
-    "offerPrice": 2.99,
+    "price": 8,
+    "offerTitle": "Iaurt grecesc 900 g",
+    "offerPrice": 17.99,
     "promo": true
    },
    "lapte": {
-    "price": 4.99,
-    "offerTitle": "Pilos Lapte Barista UHT 1 L",
-    "offerPrice": 4.99,
-    "promo": true
-   },
-   "orez": {
-    "price": 23.16,
-    "offerTitle": "RISO SCOTTI Orez ușor de gătit 2 x 125 g",
-    "offerPrice": 5.79,
+    "price": 13.49,
+    "offerTitle": "Lapte de vacă 1 L",
+    "offerPrice": 13.49,
     "promo": true
    },
    "fasole": {
@@ -57,9 +39,9 @@
     "promo": true
    },
    "cartofi": {
-    "price": 3.58,
-    "offerTitle": "Cartofi albi per kg",
-    "offerPrice": 1.79,
+    "price": 6.66,
+    "offerTitle": "Cartofi roșii pungă 3 kg",
+    "offerPrice": 9.99,
     "promo": true
    },
    "broccoli": {
@@ -98,28 +80,16 @@
     "offerPrice": 5.49,
     "promo": true
    },
-   "avocado": {
-    "price": 3.99,
-    "offerTitle": "Avocado Hass per buc.",
-    "offerPrice": 3.99,
-    "promo": true
-   },
    "lamaie": {
     "price": 2.5,
     "offerTitle": "Lămâi plasă 1 kg",
     "offerPrice": 4.99,
     "promo": true
    },
-   "unt_arahide": {
-    "price": 12.99,
-    "offerTitle": "MARIBEL Unt de arahide, bio 350 g",
-    "offerPrice": 12.99,
-    "promo": true
-   },
    "miere": {
-    "price": 7.11,
-    "offerTitle": "Miere polifloră 900 g",
-    "offerPrice": 15.99,
+    "price": 7.77,
+    "offerTitle": "- Miere de tei 900 g",
+    "offerPrice": 17.49,
     "promo": true
    },
    "unt": {
@@ -134,40 +104,16 @@
     "offerPrice": 3.49,
     "promo": true
    },
-   "crema_branza": {
-    "price": 5.49,
-    "offerTitle": "MILBONA Cremă de brânză proaspătă 200 g",
-    "offerPrice": 5.49,
-    "promo": true
-   },
-   "cascaval": {
-    "price": 13.32,
-    "offerTitle": "Pilos Cașcaval rotund 300 g",
-    "offerPrice": 9.99,
-    "promo": true
-   },
    "carne_vita": {
-    "price": 40.69,
-    "offerTitle": "Deluxe Coaste de vită gătite lent 430 g",
-    "offerPrice": 34.99,
+    "price": 69.95,
+    "offerTitle": "Tomahawk de vită per 100 g",
+    "offerPrice": 13.99,
     "promo": true
    },
    "porc": {
     "price": 14.9,
     "offerTitle": "Carne de porc, lucru per 100 g",
     "offerPrice": 1.49,
-    "promo": true
-   },
-   "miel": {
-    "price": 119.9,
-    "offerTitle": "Pastramă de miel per 100 g",
-    "offerPrice": 11.99,
-    "promo": true
-   },
-   "carnati": {
-    "price": 5,
-    "offerTitle": "Cârnați țărănești de porc 500 g",
-    "offerPrice": 12.49,
     "promo": true
    },
    "creveti": {
@@ -186,12 +132,6 @@
     "price": 4.79,
     "offerTitle": "Freshona Porumb dulce în saramură 425 ml",
     "offerPrice": 5.99,
-    "promo": true
-   },
-   "maioneza": {
-    "price": 6.39,
-    "offerTitle": "Sos de maioneză 500 ml",
-    "offerPrice": 7.99,
     "promo": true
    },
    "nuci": {
@@ -332,19 +272,20 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 540,
-   "matched": 33,
+   "offersFound": 468,
+   "matched": 23,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
     "nota-de-informare-serviciul-clien-i",
     "informare-supravegherea-video",
-    "catalogul-saptamanal-de-luni-30-11-pana-duminica-06-12",
-    "catalogul-saptamanal-de-luni-07-12-pana-duminica-13-12"
+    "catalogul-saptamanal-de-luni-07-12-pana-duminica-13-12",
+    "catalogul-deluxe",
+    "click-pick-decembrie-2026"
    ]
   },
   "kaufland": {
-   "offersFound": 346,
+   "offersFound": 332,
    "matched": 21,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO49-OC2",
