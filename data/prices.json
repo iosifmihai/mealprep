@@ -1,29 +1,11 @@
 {
- "updated": "2026-12-07T15:15:50.800Z",
+ "updated": "2026-12-08T15:28:30.502Z",
  "stores": {
   "lidl": {
    "pulpe_pui": {
     "price": 11.12,
     "offerTitle": "Pulpe de pui, superioare și inferioare per 100 g",
     "offerPrice": 1.39,
-    "promo": true
-   },
-   "somon": {
-    "price": 29.98,
-    "offerTitle": "Ocean Sea Burger de somon 200 g",
-    "offerPrice": 11.99,
-    "promo": true
-   },
-   "iaurt_grec": {
-    "price": 8,
-    "offerTitle": "Iaurt grecesc 900 g",
-    "offerPrice": 17.99,
-    "promo": true
-   },
-   "lapte": {
-    "price": 13.49,
-    "offerTitle": "Lapte de vacă 1 L",
-    "offerPrice": 13.49,
     "promo": true
    },
    "fasole": {
@@ -50,64 +32,22 @@
     "offerPrice": 5.99,
     "promo": true
    },
-   "usturoi": {
-    "price": 1.95,
-    "offerTitle": "Usturoi per kg",
-    "offerPrice": 12.99,
-    "promo": true
-   },
    "rosii": {
     "price": 3.33,
     "offerTitle": "Cartofi roșii pungă 3 kg",
     "offerPrice": 9.99,
     "promo": true
    },
-   "castraveti": {
-    "price": 2.49,
-    "offerTitle": "Castraveți Fabio per buc.",
-    "offerPrice": 2.49,
-    "promo": true
-   },
-   "spanac": {
-    "price": 4.4,
-    "offerTitle": "Spanac per pungă 500 g",
-    "offerPrice": 10.99,
-    "promo": true
-   },
-   "salata": {
-    "price": 5.49,
-    "offerTitle": "Salată Romana per buc.",
-    "offerPrice": 5.49,
+   "morcovi": {
+    "price": 2.29,
+    "offerTitle": "Morcovi per kg",
+    "offerPrice": 2.29,
     "promo": true
    },
    "lamaie": {
     "price": 2.5,
     "offerTitle": "Lămâi plasă 1 kg",
     "offerPrice": 4.99,
-    "promo": true
-   },
-   "miere": {
-    "price": 7.77,
-    "offerTitle": "- Miere de tei 900 g",
-    "offerPrice": 17.49,
-    "promo": true
-   },
-   "unt": {
-    "price": 10.76,
-    "offerTitle": "Favorina Fursecuri cu unt în formă de stea 260 g",
-    "offerPrice": 13.99,
-    "promo": true
-   },
-   "smantana": {
-    "price": 3.1,
-    "offerTitle": "Spanac preparat cu smântână 450 g",
-    "offerPrice": 3.49,
-    "promo": true
-   },
-   "carne_vita": {
-    "price": 69.95,
-    "offerTitle": "Tomahawk de vită per 100 g",
-    "offerPrice": 13.99,
     "promo": true
    },
    "porc": {
@@ -117,21 +57,15 @@
     "promo": true
    },
    "creveti": {
-    "price": 29.8,
-    "offerTitle": "Deluxe Creveți roșii argentinieni 2 kg",
-    "offerPrice": 149,
+    "price": 39.96,
+    "offerTitle": "Creveți 100 g",
+    "offerPrice": 9.99,
     "promo": true
    },
    "ciuperci": {
     "price": 6.5,
     "offerTitle": "Ciuperci grill Champignon albe caserolă 1 kg",
     "offerPrice": 12.99,
-    "promo": true
-   },
-   "porumb": {
-    "price": 4.79,
-    "offerTitle": "Freshona Porumb dulce în saramură 425 ml",
-    "offerPrice": 5.99,
     "promo": true
    },
    "nuci": {
@@ -143,9 +77,9 @@
   },
   "kaufland": {
    "pulpe_pui": {
-    "price": 13.89,
-    "offerTitle": "Gustavi Pulpe de pui cu spate\nkg kg",
-    "offerPrice": 13.89,
+    "price": 16.99,
+    "offerTitle": "La Provincia Pulpe de pui inferioare\nATM kg",
+    "offerPrice": 16.99,
     "promo": true
    },
    "somon": {
@@ -272,8 +206,8 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 468,
-   "matched": 23,
+   "offersFound": 61,
+   "matched": 12,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
@@ -285,7 +219,7 @@
    ]
   },
   "kaufland": {
-   "offersFound": 332,
+   "offersFound": 328,
    "matched": 21,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO49-OC2",
