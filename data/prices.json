@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:54:27.496Z",
+ "updated": "2026-12-10T19:38:47.757Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -40,7 +40,7 @@
    },
    "orez": {
     "price": 4.69,
-    "offerTitle": "Orez bob lung 1 kg",
+    "offerTitle": "Golden Sun Orez bob lung 1 kg",
     "offerPrice": 4.69,
     "promo": true
    },
@@ -70,7 +70,7 @@
    },
    "ceapa": {
     "price": 1.79,
-    "offerTitle": "Ceapă galbenă per kg",
+    "offerTitle": "MATRIKET Ceapă galbenă per kg",
     "offerPrice": 1.79,
     "promo": true
    },
@@ -338,7 +338,7 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 542,
+   "offersFound": 548,
    "matched": 35,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
@@ -351,7 +351,7 @@
    ]
   },
   "kaufland": {
-   "offersFound": 378,
+   "offersFound": 377,
    "matched": 20,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO50-OC2",
