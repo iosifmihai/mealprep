@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:38:47.757Z",
+ "updated": "2026-12-11T20:49:17.488Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -21,9 +21,9 @@
     "promo": true
    },
    "oua": {
-    "price": 8,
+    "price": 6.66,
     "offerTitle": "- Ouă M Sol 30 buc.",
-    "offerPrice": 23.99,
+    "offerPrice": 19.99,
     "promo": true
    },
    "iaurt_grec": {
@@ -40,7 +40,7 @@
    },
    "orez": {
     "price": 4.69,
-    "offerTitle": "Golden Sun Orez bob lung 1 kg",
+    "offerTitle": "Orez bob lung 1 kg",
     "offerPrice": 4.69,
     "promo": true
    },
@@ -130,7 +130,7 @@
    },
    "miere": {
     "price": 7.77,
-    "offerTitle": "- Miere de tei 900 g",
+    "offerTitle": "Miere de tei 900 g",
     "offerPrice": 17.49,
     "promo": true
    },
@@ -338,7 +338,7 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 548,
+   "offersFound": 551,
    "matched": 35,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
@@ -351,7 +351,7 @@
    ]
   },
   "kaufland": {
-   "offersFound": 377,
+   "offersFound": 374,
    "matched": 20,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO50-OC2",
