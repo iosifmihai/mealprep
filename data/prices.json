@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:49:28.363Z",
+ "updated": "2026-12-16T00:20:20.906Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -14,15 +14,27 @@
     "offerPrice": 1.39,
     "promo": true
    },
+   "curcan": {
+    "price": 14.95,
+    "offerTitle": "Curcan întreg per 100 g",
+    "offerPrice": 2.99,
+    "promo": true
+   },
    "oua": {
     "price": 6.66,
     "offerTitle": "Ouă M Sol 30 buc.",
     "offerPrice": 19.99,
     "promo": true
    },
+   "mozzarella": {
+    "price": 9.49,
+    "offerTitle": "ITALIAMO Mozzarella din lapte de bivoliță 250 g",
+    "offerPrice": 18.99,
+    "promo": true
+   },
    "lapte": {
     "price": 4.99,
-    "offerTitle": "Pilos Lapte de consum 1,5 L",
+    "offerTitle": "PILOS Lapte de consum 1,5 L",
     "offerPrice": 7.49,
     "promo": true
    },
@@ -34,20 +46,26 @@
    },
    "fasole": {
     "price": 2.44,
-    "offerTitle": "Freshona Fasole albă Cannellini în saramură 425 ml",
+    "offerTitle": "FRESHONA Fasole albă Cannellini în saramură 425 ml",
     "offerPrice": 2.59,
     "promo": true
    },
    "paine": {
-    "price": 5.61,
-    "offerTitle": "Pâine Durum 400 g",
-    "offerPrice": 4.49,
+    "price": 4.36,
+    "offerTitle": "Pâine multicereale 400 g",
+    "offerPrice": 3.49,
     "promo": true
    },
    "cartofi": {
     "price": 4,
     "offerTitle": "Cartofi albi sac 10 kg",
     "offerPrice": 19.99,
+    "promo": true
+   },
+   "ardei": {
+    "price": 11.99,
+    "offerTitle": "Ardei kapia roșu pungă 500 g",
+    "offerPrice": 9.99,
     "promo": true
    },
    "ceapa": {
@@ -74,10 +92,16 @@
     "offerPrice": 4.99,
     "promo": true
    },
+   "fructe_padure": {
+    "price": 14.29,
+    "offerTitle": "FRESHONA Fructe de pădure și vișine 750 g",
+    "offerPrice": 14.29,
+    "promo": true
+   },
    "avocado": {
-    "price": 3.99,
-    "offerTitle": "Avocado Hass per buc.",
-    "offerPrice": 3.99,
+    "price": 3.49,
+    "offerTitle": "Avocado per buc.",
+    "offerPrice": 3.49,
     "promo": true
    },
    "lamaie": {
@@ -88,7 +112,7 @@
    },
    "unt": {
     "price": 10.76,
-    "offerTitle": "Favorina Fursecuri cu unt în formă de stea 260 g",
+    "offerTitle": "FAVORINA Fursecuri cu unt în formă de stea 260 g",
     "offerPrice": 13.99,
     "promo": true
    },
@@ -106,25 +130,31 @@
    },
    "cascaval": {
     "price": 11.96,
-    "offerTitle": "Pilos Cașcaval per 100 g",
+    "offerTitle": "PILOS Cașcaval per 100 g",
     "offerPrice": 2.99,
     "promo": true
    },
    "porc": {
-    "price": 32.9,
-    "offerTitle": "- Pulpă de porc, feliată, pentru șnițel per 100 g",
-    "offerPrice": 3.29,
+    "price": 9.45,
+    "offerTitle": "BARONI Pate de porc 200 g",
+    "offerPrice": 1.89,
     "promo": true
    },
    "bacon": {
     "price": 7.33,
-    "offerTitle": "Pikok Bacon de porc 300 g",
+    "offerTitle": "PIKOK Bacon de porc 300 g",
     "offerPrice": 10.99,
     "promo": true
    },
    "ciuperci": {
     "price": 6.99,
     "offerTitle": "Ciuperci Champignon albe caserolă 500 g",
+    "offerPrice": 6.99,
+    "promo": true
+   },
+   "porumb": {
+    "price": 3.74,
+    "offerTitle": "FRESHONA Porumb dulce 3 x 212 ml",
     "offerPrice": 6.99,
     "promo": true
    },
@@ -136,7 +166,7 @@
    },
    "maioneza": {
     "price": 7.49,
-    "offerTitle": "Kania Sos de maioneză 400 ml",
+    "offerTitle": "KANIA Sos de maioneză 400 ml",
     "offerPrice": 7.49,
     "promo": true
    },
@@ -272,28 +302,26 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 478,
-   "matched": 24,
+   "offersFound": 515,
+   "matched": 29,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
     "nota-de-informare-serviciul-clien-i",
     "informare-supravegherea-video",
     "catalogul-saptamanal-de-luni-14-12-pana-duminica-20-12",
-    "catalogul-deluxe",
+    "catalogul-saptamanal-de-luni-21-12-pana-joi-24-12",
     "click-pick-decembrie-2026"
    ]
   },
   "kaufland": {
-   "offersFound": 369,
+   "offersFound": 370,
    "matched": 20,
    "leaflets": [
-    "RO_ro_leaflet6_3400_RO50-OC2",
-    "RO_ro_Magazine3_3400_RO50-OC3",
-    "RO_ro_Wrapper2_3400_RO50-CL4",
-    "RO_ro_Magazine2_3400_RO49-CL6",
     "RO_ro_leaflet6_3400_RO51-OC2",
-    "RO_ro_Magazine3_3400_RO51-OC3"
+    "RO_ro_Magazine3_3400_RO51-OC3",
+    "RO_ro_Wrapper2_3400_RO51-CL4",
+    "RO_ro_Magazine2_3400_RO51-CL6"
    ]
   }
  }
