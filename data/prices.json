@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T15:22:16.843Z",
+ "updated": "2026-12-17T10:56:51.548Z",
  "stores": {
   "lidl": {
    "piept_pui": {
-    "price": 26.9,
+    "price": 24.5,
     "offerTitle": "Piept de pui dezosat per 100 g",
-    "offerPrice": 2.69,
+    "offerPrice": 2.45,
     "promo": true
    },
    "pulpe_pui": {
@@ -320,7 +320,7 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 523,
+   "offersFound": 522,
    "matched": 29,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
@@ -328,12 +328,11 @@
     "nota-de-informare-serviciul-clien-i",
     "informare-supravegherea-video",
     "catalogul-saptamanal-de-luni-14-12-pana-duminica-20-12",
-    "catalogul-saptamanal-de-luni-21-12-pana-joi-24-12",
-    "click-pick-decembrie-2026"
+    "catalogul-saptamanal-de-luni-21-12-pana-joi-24-12"
    ]
   },
   "kaufland": {
-   "offersFound": 363,
+   "offersFound": 362,
    "matched": 23,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO51-OC2",
