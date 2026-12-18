@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:56:51.548Z",
+ "updated": "2026-12-18T10:31:18.372Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -185,9 +185,9 @@
     "promo": true
    },
    "pulpe_pui": {
-    "price": 16.39,
-    "offerTitle": "Vreau din România Pulpe de pui inferioare\nkg kg",
-    "offerPrice": 16.39,
+    "price": 22.99,
+    "offerTitle": "Gustavi Pulpe de pui\nsuperioare, dezososate kg",
+    "offerPrice": 22.99,
     "promo": true
    },
    "oua": {
@@ -320,7 +320,7 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 522,
+   "offersFound": 525,
    "matched": 29,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
@@ -332,13 +332,15 @@
    ]
   },
   "kaufland": {
-   "offersFound": 362,
+   "offersFound": 355,
    "matched": 23,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO51-OC2",
     "RO_ro_Magazine3_3400_RO51-OC3",
     "RO_ro_Wrapper2_3400_RO51-CL4",
-    "RO_ro_Magazine2_3400_RO51-CL6"
+    "RO_ro_Magazine2_3400_RO51-CL6",
+    "RO_ro_Magazine4_3400_RO52-OC4",
+    "RO_ro_leaflet5_3400_RO52-OC1"
    ]
   }
  }
