@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:00:26.096Z",
+ "updated": "2026-12-20T10:06:47.690Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -339,8 +339,8 @@
     "RO_ro_Magazine3_3400_RO51-OC3",
     "RO_ro_Wrapper2_3400_RO51-CL4",
     "RO_ro_Magazine2_3400_RO51-CL6",
-    "RO_ro_Magazine4_3400_RO52-OC4",
-    "RO_ro_leaflet5_3400_RO52-OC1"
+    "RO_ro_leaflet3_3400_RO52-FL3",
+    "RO_ro_Magazine4_3400_RO52-OC4"
    ]
   }
  }
