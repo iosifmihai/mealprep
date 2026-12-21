@@ -1,29 +1,17 @@
 {
- "updated": "2026-12-20T10:06:47.690Z",
+ "updated": "2026-12-21T11:46:38.180Z",
  "stores": {
   "lidl": {
-   "piept_pui": {
-    "price": 24.5,
-    "offerTitle": "Piept de pui dezosat per 100 g",
-    "offerPrice": 2.45,
-    "promo": true
-   },
    "pulpe_pui": {
-    "price": 11.12,
-    "offerTitle": "Pulpe inferioare de pui per 100 g",
-    "offerPrice": 1.39,
+    "price": 29.52,
+    "offerTitle": "LA PROVINCIA Pulpe de pui superioare, dezosate per 100 g",
+    "offerPrice": 3.69,
     "promo": true
    },
    "curcan": {
     "price": 14.95,
     "offerTitle": "Curcan întreg per 100 g",
     "offerPrice": 2.99,
-    "promo": true
-   },
-   "oua": {
-    "price": 6.66,
-    "offerTitle": "Ouă M Sol 30 buc.",
-    "offerPrice": 19.99,
     "promo": true
    },
    "mozzarella": {
@@ -33,21 +21,9 @@
     "promo": true
    },
    "lapte": {
-    "price": 4.99,
-    "offerTitle": "PILOS Lapte de consum 1,5 L",
-    "offerPrice": 7.49,
-    "promo": true
-   },
-   "orez": {
-    "price": 4.69,
-    "offerTitle": "GOLDEN SUN Orez bob lung 1 kg",
-    "offerPrice": 4.69,
-    "promo": true
-   },
-   "fasole": {
-    "price": 2.44,
-    "offerTitle": "FRESHONA Fasole albă Cannellini în saramură 425 ml",
-    "offerPrice": 2.59,
+    "price": 8.49,
+    "offerTitle": "Lapte de consum 1 L",
+    "offerPrice": 8.49,
     "promo": true
    },
    "paine": {
@@ -57,9 +33,9 @@
     "promo": true
    },
    "cartofi": {
-    "price": 4,
-    "offerTitle": "Cartofi albi sac 10 kg",
-    "offerPrice": 19.99,
+    "price": 11.99,
+    "offerTitle": "Cartofi spălați sac 2,5 kg",
+    "offerPrice": 14.99,
     "promo": true
    },
    "ardei": {
@@ -69,27 +45,9 @@
     "promo": true
    },
    "ceapa": {
-    "price": 1.79,
-    "offerTitle": "Ceapă galbenă per kg",
-    "offerPrice": 1.79,
-    "promo": true
-   },
-   "salata": {
-    "price": 5.49,
-    "offerTitle": "Salată Iceberg per buc.",
-    "offerPrice": 5.49,
-    "promo": true
-   },
-   "morcovi": {
-    "price": 2.29,
-    "offerTitle": "Morcovi per kg",
-    "offerPrice": 2.29,
-    "promo": true
-   },
-   "banane": {
-    "price": 5.09,
-    "offerTitle": "Banane per kg",
-    "offerPrice": 4.99,
+    "price": 2.49,
+    "offerTitle": "RYNECZEK LIDLA Ceapă roșie per kg",
+    "offerPrice": 2.49,
     "promo": true
    },
    "fructe_padure": {
@@ -105,9 +63,9 @@
     "promo": true
    },
    "lamaie": {
-    "price": 4.99,
-    "offerTitle": "Lămâi cu coajă netratată plasă 500 g",
-    "offerPrice": 4.99,
+    "price": 5.49,
+    "offerTitle": "Lămâi bio plasă 500 g",
+    "offerPrice": 5.49,
     "promo": true
    },
    "unt": {
@@ -116,34 +74,16 @@
     "offerPrice": 13.99,
     "promo": true
    },
-   "smantana": {
-    "price": 8.38,
-    "offerTitle": "SANLACTA Smântână 200 g",
-    "offerPrice": 4.19,
-    "promo": true
-   },
-   "crema_branza": {
-    "price": 10.8,
-    "offerTitle": "PHILADELPHIA Cremă de brânză 500 g",
-    "offerPrice": 26.99,
-    "promo": true
-   },
    "cascaval": {
-    "price": 11.96,
-    "offerTitle": "PILOS Cașcaval per 100 g",
-    "offerPrice": 2.99,
+    "price": 11.99,
+    "offerTitle": "PILOS Cașcaval Rucăr 500 g",
+    "offerPrice": 14.99,
     "promo": true
    },
    "porc": {
     "price": 9.45,
     "offerTitle": "BARONI Pate de porc 200 g",
     "offerPrice": 1.89,
-    "promo": true
-   },
-   "bacon": {
-    "price": 7.33,
-    "offerTitle": "PIKOK Bacon de porc 300 g",
-    "offerPrice": 10.99,
     "promo": true
    },
    "ciuperci": {
@@ -156,18 +96,6 @@
     "price": 3.74,
     "offerTitle": "FRESHONA Porumb dulce 3 x 212 ml",
     "offerPrice": 6.99,
-    "promo": true
-   },
-   "mustar": {
-    "price": 2.99,
-    "offerTitle": "Muștar 300 g",
-    "offerPrice": 2.99,
-    "promo": true
-   },
-   "maioneza": {
-    "price": 7.49,
-    "offerTitle": "KANIA Sos de maioneză 400 ml",
-    "offerPrice": 7.49,
     "promo": true
    },
    "nuci": {
@@ -320,27 +248,27 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 522,
-   "matched": 29,
+   "offersFound": 465,
+   "matched": 17,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
     "nota-de-informare-serviciul-clien-i",
     "informare-supravegherea-video",
-    "catalogul-saptamanal-de-luni-14-12-pana-duminica-20-12",
-    "catalogul-saptamanal-de-luni-21-12-pana-joi-24-12"
+    "catalogul-saptamanal-de-luni-21-12-pana-joi-24-12",
+    "catalogul-deluxe"
    ]
   },
   "kaufland": {
-   "offersFound": 354,
+   "offersFound": 420,
    "matched": 23,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO51-OC2",
     "RO_ro_Magazine3_3400_RO51-OC3",
     "RO_ro_Wrapper2_3400_RO51-CL4",
-    "RO_ro_Magazine2_3400_RO51-CL6",
-    "RO_ro_leaflet3_3400_RO52-FL3",
-    "RO_ro_Magazine4_3400_RO52-OC4"
+    "RO_ro_leaflet5_3400_RO52-OC1",
+    "RO_ro_Magazine4_3400_RO52-OC4",
+    "RO_ro_Magazine2_3400_RO51-CL6"
    ]
   }
  }
