@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:46:38.180Z",
+ "updated": "2026-12-22T11:33:07.006Z",
  "stores": {
   "lidl": {
    "pulpe_pui": {
@@ -46,7 +46,7 @@
    },
    "ceapa": {
     "price": 2.49,
-    "offerTitle": "RYNECZEK LIDLA Ceapă roșie per kg",
+    "offerTitle": "Ceapă roșie per kg",
     "offerPrice": 2.49,
     "promo": true
    },
@@ -248,7 +248,7 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 465,
+   "offersFound": 470,
    "matched": 17,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
@@ -260,7 +260,7 @@
    ]
   },
   "kaufland": {
-   "offersFound": 420,
+   "offersFound": 412,
    "matched": 23,
    "leaflets": [
     "RO_ro_leaflet6_3400_RO51-OC2",
