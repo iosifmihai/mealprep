@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-22T11:33:07.006Z",
+ "updated": "2026-12-23T11:27:14.926Z",
  "stores": {
   "lidl": {
+   "piept_pui": {
+    "price": 28.9,
+    "offerTitle": "Piept de pui per 100 g",
+    "offerPrice": 2.89,
+    "promo": true
+   },
    "pulpe_pui": {
-    "price": 29.52,
-    "offerTitle": "LA PROVINCIA Pulpe de pui superioare, dezosate per 100 g",
-    "offerPrice": 3.69,
+    "price": 11.12,
+    "offerTitle": "Pulpe de pui, superioare și inferioare per 100 g",
+    "offerPrice": 1.39,
     "promo": true
    },
    "curcan": {
@@ -14,10 +20,16 @@
     "offerPrice": 2.99,
     "promo": true
    },
+   "ton": {
+    "price": 11.13,
+    "offerTitle": "NIXE File de ton în ulei de floarea-soarelui 4 x 70 g",
+    "offerPrice": 12.99,
+    "promo": true
+   },
    "mozzarella": {
-    "price": 9.49,
-    "offerTitle": "Mozzarella din lapte de bivoliță 250 g",
-    "offerPrice": 18.99,
+    "price": 3.49,
+    "offerTitle": "MILBONA Mozzarella Classic 125 g",
+    "offerPrice": 3.49,
     "promo": true
    },
    "lapte": {
@@ -26,10 +38,16 @@
     "offerPrice": 8.49,
     "promo": true
    },
+   "naut": {
+    "price": 4.98,
+    "offerTitle": "Năut 240 g",
+    "offerPrice": 2.99,
+    "promo": true
+   },
    "paine": {
-    "price": 4.36,
-    "offerTitle": "Pâine multicereale 400 g",
-    "offerPrice": 3.49,
+    "price": 3.21,
+    "offerTitle": "Pâinea Campionilor 700 g",
+    "offerPrice": 4.49,
     "promo": true
    },
    "cartofi": {
@@ -68,10 +86,22 @@
     "offerPrice": 5.49,
     "promo": true
    },
+   "pesto": {
+    "price": 5.99,
+    "offerTitle": "Pesto 190 g",
+    "offerPrice": 5.99,
+    "promo": true
+   },
    "unt": {
-    "price": 10.76,
-    "offerTitle": "FAVORINA Fursecuri cu unt în formă de stea 260 g",
-    "offerPrice": 13.99,
+    "price": 6.8,
+    "offerTitle": "- Croissant cu unt și cremă Nougat 85 g",
+    "offerPrice": 2.89,
+    "promo": true
+   },
+   "crema_branza": {
+    "price": 10.66,
+    "offerTitle": "PHILADELPHIA Cremă de brânză XL 300 g",
+    "offerPrice": 15.99,
     "promo": true
    },
    "cascaval": {
@@ -86,6 +116,18 @@
     "offerPrice": 1.89,
     "promo": true
    },
+   "carnati": {
+    "price": 3.6,
+    "offerTitle": "Carnați groși de porc 1 kg",
+    "offerPrice": 17.99,
+    "promo": true
+   },
+   "creveti": {
+    "price": 51.96,
+    "offerTitle": "Creveți cu sos 100 g",
+    "offerPrice": 12.99,
+    "promo": true
+   },
    "ciuperci": {
     "price": 6.99,
     "offerTitle": "Ciuperci Champignon albe caserolă 500 g",
@@ -98,6 +140,18 @@
     "offerPrice": 6.99,
     "promo": true
    },
+   "mustar": {
+    "price": 4.19,
+    "offerTitle": "LA MINUT Muștar 300 g",
+    "offerPrice": 4.19,
+    "promo": true
+   },
+   "maioneza": {
+    "price": 5.52,
+    "offerTitle": "Sos de maioneză 470 ml / 480 ml",
+    "offerPrice": 6.49,
+    "promo": true
+   },
    "nuci": {
     "price": 18.99,
     "offerTitle": "FAVORINA Nuci / Migdale glazurate 200 g",
@@ -106,169 +160,36 @@
    }
   },
   "kaufland": {
-   "piept_pui": {
-    "price": 27.49,
-    "offerTitle": "Gustavi Mușchiulet\ndin piept de pui kg",
-    "offerPrice": 27.49,
-    "promo": true
-   },
-   "pulpe_pui": {
-    "price": 22.99,
-    "offerTitle": "Gustavi Pulpe de pui\nsuperioare, dezososate kg",
-    "offerPrice": 22.99,
-    "promo": true
-   },
-   "oua": {
-    "price": 6.66,
-    "offerTitle": "Ouă proaspete M cofraj\n30 bucăţi 30 bucăţi",
-    "offerPrice": 19.99,
-    "promo": true
-   },
-   "lapte": {
-    "price": 8.19,
-    "offerTitle": "Covalact Lapte 1 l",
-    "offerPrice": 8.19,
-    "promo": true
-   },
-   "naut": {
-    "price": 6.66,
-    "offerTitle": "Roua Năut boabe\nîn saramură 540 g",
-    "offerPrice": 8.99,
-    "promo": true
-   },
-   "fasole": {
-    "price": 4.5,
-    "offerTitle": "Maxims Fasole albă\nextra 800 g",
-    "offerPrice": 8.99,
-    "promo": true
-   },
-   "cartofi": {
-    "price": 13.98,
-    "offerTitle": "K-Classic Cartofi pentru cuptor 1000 g",
-    "offerPrice": 6.99,
-    "promo": true
-   },
-   "rosii": {
-    "price": 8.89,
-    "offerTitle": "Roşii kg",
-    "offerPrice": 8.89,
-    "promo": true
-   },
-   "lamaie": {
-    "price": 3,
-    "offerTitle": "Lămâi kg\nNerec.consumul cojii kg",
-    "offerPrice": 5.99,
-    "promo": true
-   },
-   "mazare": {
-    "price": 9.92,
-    "offerTitle": "Olympia Mazăre verde boabe\n680 g 680 g",
-    "offerPrice": 8.99,
-    "promo": true
-   },
-   "miere": {
-    "price": 8.4,
-    "offerTitle": "Moş Costache Miere 900 g",
-    "offerPrice": 18.89,
-    "promo": true
-   },
-   "unt": {
-    "price": 5.99,
-    "offerTitle": "Bucovina unt\n200 g 200 g",
-    "offerPrice": 5.99,
-    "promo": true
-   },
-   "smantana": {
-    "price": 8.47,
-    "offerTitle": "Albalact Smântână 850 g",
-    "offerPrice": 17.99,
-    "promo": true
-   },
-   "cascaval": {
-    "price": 11.96,
-    "offerTitle": "Lacto Fresh Cașcaval rucăr de vacă\n40% grăsime, 100 g 100 g",
-    "offerPrice": 2.99,
-    "promo": true
-   },
-   "carne_vita": {
-    "price": 30,
-    "offerTitle": "Irish Beef Rasol de vită fără os kg",
-    "offerPrice": 59.99,
-    "promo": true
-   },
-   "porc": {
-    "price": 11.99,
-    "offerTitle": "Comtim Amestec de porc kg",
-    "offerPrice": 11.99,
-    "promo": true
-   },
-   "bacon": {
-    "price": 11.98,
-    "offerTitle": "Cris-Tim Bacon fiert afumat\n100gr 100gr",
-    "offerPrice": 5.99,
-    "promo": true
-   },
-   "carnati": {
-    "price": 7.98,
-    "offerTitle": "Aldis Cârnați Cabanos\n100gr 100gr",
-    "offerPrice": 3.99,
-    "promo": true
-   },
-   "creveti": {
-    "price": 51.96,
-    "offerTitle": "Ocean Fish Creveți marinați 100 g",
-    "offerPrice": 12.99,
-    "promo": true
-   },
-   "fasole_verde": {
-    "price": 8.99,
-    "offerTitle": "Frescoverde Fasole verde\n1 kg 1 kg",
-    "offerPrice": 11.99,
-    "promo": true
-   },
-   "ciuperci": {
-    "price": 6.24,
-    "offerTitle": "Copex Ciuperci tăiate 800 g",
-    "offerPrice": 9.99,
-    "promo": true
-   },
-   "porumb": {
-    "price": 4.99,
-    "offerTitle": "Alex Star Porumb dulce 340 g",
-    "offerPrice": 4.99,
-    "promo": true
-   },
-   "maioneza": {
-    "price": 9.88,
-    "offerTitle": "Univer Sos maioneză 380 g",
-    "offerPrice": 9.39,
+   "nuci": {
+    "price": 10.98,
+    "offerTitle": "Nucina Năut\nglazurat 100 g",
+    "offerPrice": 5.49,
     "promo": true
    }
   }
  },
  "stats": {
   "lidl": {
-   "offersFound": 470,
-   "matched": 17,
+   "offersFound": 502,
+   "matched": 26,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
     "nota-de-informare-serviciul-clien-i",
     "informare-supravegherea-video",
     "catalogul-saptamanal-de-luni-21-12-pana-joi-24-12",
-    "catalogul-deluxe"
+    "catalogul-saptamanal-din-27-12-pana-in-03-01"
    ]
   },
   "kaufland": {
-   "offersFound": 412,
-   "matched": 23,
+   "offersFound": 147,
+   "matched": 1,
    "leaflets": [
-    "RO_ro_leaflet6_3400_RO51-OC2",
-    "RO_ro_Magazine3_3400_RO51-OC3",
-    "RO_ro_Wrapper2_3400_RO51-CL4",
     "RO_ro_leaflet5_3400_RO52-OC1",
+    "RO_ro_leaflet3_3400_RO52-FL3",
     "RO_ro_Magazine4_3400_RO52-OC4",
-    "RO_ro_Magazine2_3400_RO51-CL6"
+    "RO_ro_Magazine2_3400_RO51-CL6",
+    "RO_ro_leaflet4_3400_RO50-FL4"
    ]
   }
  }
