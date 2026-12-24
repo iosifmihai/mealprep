@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:27:14.926Z",
+ "updated": "2026-12-24T11:27:01.850Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -170,7 +170,7 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 502,
+   "offersFound": 501,
    "matched": 26,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
