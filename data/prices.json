@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:27:01.850Z",
+ "updated": "2026-12-25T11:30:02.083Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -151,12 +151,6 @@
     "offerTitle": "Sos de maioneză 470 ml / 480 ml",
     "offerPrice": 6.49,
     "promo": true
-   },
-   "nuci": {
-    "price": 18.99,
-    "offerTitle": "FAVORINA Nuci / Migdale glazurate 200 g",
-    "offerPrice": 18.99,
-    "promo": true
    }
   },
   "kaufland": {
@@ -170,15 +164,15 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 501,
-   "matched": 26,
+   "offersFound": 459,
+   "matched": 25,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
     "nota-de-informare-serviciul-clien-i",
     "informare-supravegherea-video",
-    "catalogul-saptamanal-de-luni-21-12-pana-joi-24-12",
-    "catalogul-saptamanal-din-27-12-pana-in-03-01"
+    "catalogul-saptamanal-din-27-12-pana-in-03-01",
+    "catalogul-deluxe"
    ]
   },
   "kaufland": {
@@ -189,7 +183,8 @@
     "RO_ro_leaflet3_3400_RO52-FL3",
     "RO_ro_Magazine4_3400_RO52-OC4",
     "RO_ro_Magazine2_3400_RO51-CL6",
-    "RO_ro_leaflet4_3400_RO50-FL4"
+    "RO_ro_leaflet4_3400_RO50-FL4",
+    "RO_ro_leaflet5_3400_RO53-OC1"
    ]
   }
  }
