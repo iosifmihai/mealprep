@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:02:49.172Z",
+ "updated": "2026-12-29T12:29:47.343Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -112,11 +112,11 @@
     "nota-de-informare-serviciul-clien-i",
     "informare-supravegherea-video",
     "catalogul-saptamanal-din-27-12-pana-in-03-01",
-    "catalogul-deluxe"
+    "catalogul-saptamanal-din-02-01-pana-in-03-01"
    ]
   },
   "kaufland": {
-   "offersFound": 82,
+   "offersFound": 84,
    "matched": 1,
    "leaflets": [
     "RO_ro_leaflet5_3400_RO53-OC1",
