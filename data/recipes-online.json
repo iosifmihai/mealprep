@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T12:31:01.152Z",
+ "updated": "2026-12-30T11:52:43.256Z",
  "source": "TheMealDB",
- "count": 768,
+ "count": 769,
  "recipes": [
   {
    "id": "mdb_53483",
@@ -29551,6 +29551,69 @@
    "online": true,
    "name_ro": "Colcanon de jambon",
    "steps_ro": "PASUL 1\r\nCurățați și tăiați cartofii în bucăți egale, de mărime medie. Se pune într-o cratiță mare umplută cu apă rece cu sare, se aduce la fierbere și se fierbe timp de 10-15 minute până când un cuțit poate fi introdus ușor în cartofi.\r\n\r\nPASUL 2\r\nÎntre timp, topește untul într-o tigaie mare la foc mediu. Adăugați usturoiul, varza, ceapa primăvară și niște condimente. Se amestecă din când în când până când varza se ofilește, dar încă mai păstrează puțină mușcătură, apoi se lasă deoparte.\r\n\r\nPASUL 3\r\nScurgeți cartofii, lăsați să se usuce la abur câteva minute, apoi pasați cu smântână, muștar și condimente în aceeași cratiță. Se amestecă varza și jaretul de șuncă. Păstrați cald la foc mic.\r\n\r\nPASUL 4\r\nReincalziti tigaia cu care ati gatit varza (nu este nevoie sa o spalati mai intai), adaugati un strop de ulei, spargeti ouale si prajiti dupa bunul plac. Pentru a servi, împărțiți colcannonul între boluri și acoperiți fiecare cu un ou prăjit."
+  },
+  {
+   "id": "mdb_53582",
+   "name": "High Protein Baked Pancake Bowls",
+   "type": "breakfast",
+   "category": "Breakfast",
+   "area": "",
+   "time": 45,
+   "kcal": 400,
+   "diet": [
+    "echilibrat",
+    "vegetarian"
+   ],
+   "allergens": [
+    "oua",
+    "lactoza",
+    "gluten"
+   ],
+   "ing": {
+    "oua": 1,
+    "iaurt_grec": 50,
+    "lapte": 60
+   },
+   "other": [],
+   "full": [
+    {
+     "name": "Egg",
+     "measure": "4",
+     "ro": "4 ou"
+    },
+    {
+     "name": "Greek Yogurt",
+     "measure": "200g",
+     "ro": "200 g iaurt grecesc"
+    },
+    {
+     "name": "Milk",
+     "measure": "1 cup",
+     "ro": "1 cană de lapte"
+    },
+    {
+     "name": "All purpose flour",
+     "measure": "1 cup",
+     "ro": "1 cană făină universală"
+    },
+    {
+     "name": "Sugar",
+     "measure": "2 tsp",
+     "ro": "2 linguri de zahăr"
+    },
+    {
+     "name": "Baking Powder",
+     "measure": "1/2 tsp",
+     "ro": "1/2 linguriță praf de copt"
+    }
+   ],
+   "steps": "Ingredients (Per Bowl):\r\n\r\n1 egg\r\n50g 0% Plain Greek Yogurt\r\n¼ cup + 2 tbsp milk (I used lactancia high protein skim)\r\n¼ cup All purpose flour\r\n1 Serving of protein powder (I used vanilla cake flavour)\r\n2 tsp zero calorie sweetener or sweetener of choice (I used splenda)\r\n1/2 tsp baking powder\r\n\r\nMy Toppings: ½ banana + 1 serving of 70% Dark Chocolate Chips (80cal 1g protein)\r\n\r\n\r\nInstructions:\r\n\r\nPreheat oven to 350 degrees\r\nAdd each ingredient to you oven safe container and mix well\r\nAdd toppings of choice and gently stir in\r\nBake for 20-22 minutes\r\nRemove from oven and let cool\r\nCover and reheat in microwave when ready to eat",
+   "image": "",
+   "video": "",
+   "source": "https://docs.google.com/document/u/0/d/1pto3PcqxpVk5FBQOmH_BGbM4DVs-DEcSBfNn1bdfH0o/mobilebasic",
+   "online": true,
+   "name_ro": "Boluri cu clătite la cuptor cu conținut ridicat de proteine",
+   "steps_ro": "Ingrediente (per bol):\r\n\r\n1 ou\r\n50 g iaurt grecesc simplu 0%\r\n¼ cană + 2 linguri lapte (eu am folosit lactancia high protein degrem)\r\n¼ cană făină universală\r\n1 porție de pudră proteică (eu am folosit aromă de prăjitură cu vanilie)\r\n2 linguri de îndulcitor cu zero calorii sau îndulcitor la alegere (eu am folosit splenda)\r\n1/2 lingurita praf de copt\r\n\r\nGarniturile mele: ½ banană + 1 porție de 70% Chips de ciocolată neagră (80cal 1g proteină)\r\n\r\n\r\nInstructiuni:\r\n\r\nPreîncălziți cuptorul la 350 de grade\r\nAdăugați fiecare ingredient în recipientul pentru cuptor și amestecați bine\r\nAdăugați toppingurile la alegere și amestecați ușor\r\nSe coace 20-22 de minute\r\nScoateți din cuptor și lăsați să se răcească\r\nAcoperiți și reîncălziți în cuptorul cu microunde când este gata de mâncare"
   },
   {
    "id": "mdb_53340",
