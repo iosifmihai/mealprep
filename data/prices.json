@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:51:32.876Z",
+ "updated": "2026-12-31T12:17:07.660Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -135,9 +135,9 @@
     "promo": true
    },
    "crema_branza": {
-    "price": 10.66,
-    "offerTitle": "PHILADELPHIA Cremă de brânză XL 300 g",
-    "offerPrice": 15.99,
+    "price": 7.75,
+    "offerTitle": "Cremă de brânză 250 g",
+    "offerPrice": 9.69,
     "promo": true
    },
    "cascaval": {
@@ -194,7 +194,7 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 446,
+   "offersFound": 460,
    "matched": 30,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
@@ -211,10 +211,10 @@
    "leaflets": [
     "RO_ro_leaflet5_3400_RO53-OC1",
     "RO_ro_leaflet3_3400_RO52-FL3",
-    "RO_ro_Wrapper1_3400_RO53-CL3",
     "RO_ro_Magazine4_3400_RO53-OC4",
     "RO_ro_Magazine2_3400_RO51-CL6",
-    "RO_ro_leaflet4_3400_RO50-FL4"
+    "RO_ro_leaflet4_3400_RO50-FL4",
+    "RO_ro_leaflet3_3400_RO53-FL3"
    ]
   }
  }
