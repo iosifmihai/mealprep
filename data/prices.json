@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:17:07.660Z",
+ "updated": "2027-01-01T12:46:24.438Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -34,7 +34,7 @@
    },
    "lapte": {
     "price": 3.99,
-    "offerTitle": "MILBONA Lapte proaspăt 1,5% 1,5 L",
+    "offerTitle": "PILOS Lapte proaspăt 1,5% 1,5 L",
     "offerPrice": 5.99,
     "promo": true
    },
@@ -164,12 +164,6 @@
     "offerPrice": 12.99,
     "promo": true
    },
-   "ciuperci": {
-    "price": 6.99,
-    "offerTitle": "Ciuperci Champignon albe caserolă 500 g",
-    "offerPrice": 6.99,
-    "promo": true
-   },
    "mustar": {
     "price": 2.99,
     "offerTitle": "CĂMARA NOASTRĂ Muștar 300 g",
@@ -194,8 +188,8 @@
  },
  "stats": {
   "lidl": {
-   "offersFound": 460,
-   "matched": 30,
+   "offersFound": 445,
+   "matched": 29,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
     "protectia-datelor-in-magazine",
@@ -206,16 +200,14 @@
    ]
   },
   "kaufland": {
-   "offersFound": 84,
-   "matched": 1,
+   "offersFound": 0,
+   "matched": 0,
    "leaflets": [
     "RO_ro_leaflet5_3400_RO53-OC1",
-    "RO_ro_leaflet3_3400_RO52-FL3",
     "RO_ro_Magazine4_3400_RO53-OC4",
-    "RO_ro_Magazine2_3400_RO51-CL6",
-    "RO_ro_leaflet4_3400_RO50-FL4",
     "RO_ro_leaflet3_3400_RO53-FL3"
-   ]
+   ],
+   "keptPrevious": true
   }
  }
 }
