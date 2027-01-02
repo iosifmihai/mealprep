@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:46:24.438Z",
+ "updated": "2027-01-02T11:27:42.165Z",
  "stores": {
   "lidl": {
    "piept_pui": {
@@ -34,7 +34,7 @@
    },
    "lapte": {
     "price": 3.99,
-    "offerTitle": "PILOS Lapte proaspăt 1,5% 1,5 L",
+    "offerTitle": "MILBONA Lapte proaspăt 1,5% 1,5 L",
     "offerPrice": 5.99,
     "promo": true
    },
@@ -178,17 +178,17 @@
    }
   },
   "kaufland": {
-   "nuci": {
-    "price": 10.98,
-    "offerTitle": "Nucina Năut\nglazurat 100 g",
-    "offerPrice": 5.49,
+   "crema_branza": {
+    "price": 15.98,
+    "offerTitle": "Garcia Baquero Cremă brânză trufe\n125 g 125 g",
+    "offerPrice": 9.99,
     "promo": true
    }
   }
  },
  "stats": {
   "lidl": {
-   "offersFound": 445,
+   "offersFound": 443,
    "matched": 29,
    "leaflets": [
     "cont-my-lidl-protectia-datelor-cookies",
@@ -200,14 +200,13 @@
    ]
   },
   "kaufland": {
-   "offersFound": 0,
-   "matched": 0,
+   "offersFound": 65,
+   "matched": 1,
    "leaflets": [
     "RO_ro_leaflet5_3400_RO53-OC1",
-    "RO_ro_Magazine4_3400_RO53-OC4",
-    "RO_ro_leaflet3_3400_RO53-FL3"
-   ],
-   "keptPrevious": true
+    "RO_ro_leaflet3_3400_RO53-FL3",
+    "RO_ro_Magazine4_3400_RO53-OC4"
+   ]
   }
  }
 }
